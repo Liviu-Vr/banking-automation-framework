@@ -1,0 +1,6 @@
+{
+  "name": "Local Maven Execution",
+  "type": "maven",
+  "buildName": "banking-automation-framework",
+  "reportName": "Banking Automation Allure Report"
+}
